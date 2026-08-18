@@ -153,3 +153,8 @@ Emirates Skywards vs Etihad Guest for a frequent flyer
 
 - The backend creates and reads local conversation and snapshot files under `backend/data/`.
 - Some comparison features depend on the presence of ChromaDB and Neo4j data.
+
+## Authors
+
+* Nishita Singh [ohnonyx](https://github.com/ohnonyx)
+* Nithya Prashaanthi. R [nithya-1385](https://github.com/nithya-1385)
